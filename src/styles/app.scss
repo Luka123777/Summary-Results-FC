@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
+
+$hankenFont: "Hanken Grotesk", sans-serif;
+
+html{
+    body{
+        margin: 0;
+        padding: 0;
+        background-color: hsl(221, 100%, 96%);
+
+        .content{
+            width: 100%;
+        
+            .summary_content{
+                width: 50%;
+                height: 500px;
+                display: flex;
+                font-family: $hankenFont;
+                margin: 0 auto;
+                margin-top: 150px;
+
+                .preview{
+                    flex: 5;
+                    display: flex;
+                    flex-direction: column;
+                    text-align: center;
+                    padding: 20px;
+                    background: linear-gradient(to bottom,hsl(252, 100%, 67%), hsl(241, 81%, 54%) );
+                    border-radius: 20px;
+                    z-index: 5;
+                    padding-bottom: 25px;
+
+                    .title{
+                        color: rgba(255, 255, 255, 0.8);
+                        font-size: 25px;
+                        margin-top: 10px;
+                        margin-bottom: 25px;
+                    }
+                    .result_circle{
+                        background:linear-gradient(to bottom, hsl(256, 72%, 46%, 1),hsla(241, 72%, 46%, 0));
+                        width: 180px;
+                        height: 180px;
+                        margin: 0 auto;
+                        border-radius: 50%;
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                        justify-content: center;
+                        margin-bottom: 20px;
+
+                        h1{
+                            margin: 0;
+                            color: white;
+                            font-size: 65px;
+                        }
+                        p{
+                            margin: 0;
+                            color: rgb(255, 255, 255,0.5);
+                        }
+                    }
+                    h1{
+                        color: white;
+                        margin: 0 auto;
+                        margin-bottom: 20px;
+                    }
+                    p{
+                        color: white;
+                        width: 70%;
+                        margin: 0 auto;
+                    }
+                }
+                .view{
+                    flex: 5;
+                    flex-direction: column;
+                    background-color: white;
+                    margin-left: -12px;
+                    z-index: 4;
+                    border-top-right-radius: 20px;
+                    border-bottom-right-radius: 20px;
+                    padding-left: 42px;
+                    display: flex;
+                    justify-content: space-around;
+                    // align-items: center;
+                    padding-right: 30px;
+                    padding-bottom: 25px;
+
+                    
+                    .title{
+                        font-size: 25px;
+                        text-align: left;
+                        margin: 0;
+                        margin-top: 10px;
+
+                    }
+                    .summary_sume{
+                        display: flex;
+                        flex-direction: column;
+                        gap: 15px;
+                        width: 100%;
+
+                        div{
+                            display: flex;
+                            border-radius: 12px;
+                            // padding: 2px;
+                            justify-content: space-between;
+                            padding-left: 10px;
+                            padding-right: 20px;
+
+                            .group{
+                                display: flex;
+                                align-items: center;
+                                font-weight: 700;
+
+                                img{
+                                    width: 18px;
+                                    height: 18px;
+                                }
+                            }
+
+                            .category{
+                                font-weight: 700;
+
+                                span{
+                                    font-weight: 500;
+                                    opacity: 0.5;
+                                }
+                            }
+                        }
+                    }
+                    button{
+                        background-color: hsl(224, 30%, 27%) ;
+                        width: 100%;
+                        padding: 15px;
+                        font-weight: 700;
+                        font-size: 20px;
+                        border-radius: 30px;
+                        outline: none;
+                        border: none;
+                        color: white;
+                        cursor: pointer;
+
+                        &:hover{
+                            background: linear-gradient(to bottom,hsl(252, 100%, 67%), hsl(241, 81%, 54%) );
+                            transition: background 1s ease;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 767px) {
+    html{
+        body{
+            .content{
+                height: 100vh;
+                background-color: white;
+                .summary_content{
+                    width: 100%;
+                    flex-direction: column;
+                    margin: 0;
+                    height: 100%;
+
+                    .preview{
+                        border-radius: 0px;
+                        border-bottom-left-radius:25px;
+                        border-bottom-right-radius:25px;
+                    }
+                    .view{
+                        .title{
+                            padding-top: 10px;
+                        }
+                        .summary_sume{
+                            padding-top: 20px;
+                        }
+                        button{
+                            margin-top: 20px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
